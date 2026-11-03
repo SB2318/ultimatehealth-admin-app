@@ -89,3 +89,5 @@ expo-env.d.ts
 google-services.json
 FirebaseContext.tsx
 GoogleService-Info.plist
+__pycache__/
+*.py[cod]

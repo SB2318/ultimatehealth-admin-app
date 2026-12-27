@@ -202,3 +202,5 @@ If you encounter any issues or have any feedback or suggestions, please open an 
 - Backend: [ultimatehealth-backend](https://github.com/SB2318/ultimatehealth-backend)
 - Content Checker: [VeriWise-Content-Check](https://github.com/SB2318/VeriWise-Content-Check)
 - Release Notes: [v1.2.0 Release Notes](docs/RELEASE_NOTES_v1.2.0.md)
+
+## Architecture Update (Due by 5 Jan, 2027)

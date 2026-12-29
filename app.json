@@ -81,9 +81,11 @@
       [
         "expo-audio",
         {
-          "microphonePermission": "Allow UltimateHealth to access your microphone."
+          "microphonePermission": "Allow UltimateHealth to access your microphone.",
+          "enableBackgroundRecording": false
         }
-      ]
+      ],
+      "./plugins/withPlayStoreFixes"
     ],
     "experiments": {
       "typedRoutes": true,
